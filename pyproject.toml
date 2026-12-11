@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alphapulse-oss"
+version = "1.0.0"
+description = "Zero-lookahead vectorized quant backtester & live multi-exchange funding/basis toolkit"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "AlphaPulse Quant Team"}
+]
+keywords = ["quant", "backtesting", "funding-rate", "basis-arbitrage", "crypto", "algorithmic-trading", "vectorized"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+fast = ["numpy>=1.24"]
+full = ["numpy>=1.24", "rich>=13.0"]
+
+[project.scripts]
+alphapulse = "alphapulse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["alphapulse*"]
