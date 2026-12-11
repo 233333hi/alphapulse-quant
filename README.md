@@ -56,8 +56,10 @@ python -m alphapulse.cli benchmark --bars 17520
 | Live Discord / Telegram / Slack / HMAC Webhook Alerts | — | Included |
 | Offline Ed25519 License (Zero Telemetry, One-Time Purchase) | MIT | Starter $29 · Pro $79 · Desk $199 (5 seats) |
 
-**Get AlphaPulse Pro (One-Time Offline License, 14-Day Refund Policy):**  
-[https://lllooo165.itch.io/alphapulse-pro](https://lllooo165.itch.io/alphapulse-pro)
+**Get AlphaPulse Pro (Live Paid Checkout — One-Time Offline License, 14-Day Refund Policy):**
+- **Direct Checkout (itch.io):** [https://lllooo165.itch.io/alphapulse-pro](https://lllooo165.itch.io/alphapulse-pro)
+- **Try Live Browser Sandbox:** [https://caliperdev.site/playgrounds/alphapulse_live_sandbox.html](https://caliperdev.site/playgrounds/alphapulse_live_sandbox.html)
+- **Official Storefront & Pricing:** [https://caliperdev.site/pricing.html](https://caliperdev.site/pricing.html)
 
 ## License
 
